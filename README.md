@@ -1,1 +1,3 @@
-ssafy 16기 도전!! 이륙하라 16기.
+Je m'appelle Sophie.
+
+Comment tu t'appelles?
